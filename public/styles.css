@@ -90,12 +90,12 @@ button,textarea{
 }
 
 .button_container button:hover{
-    border: solid 1px white;
-
+    border-color:  white;
 }
 textarea{
     width: 100%;
     align-items: center;
+    text-wrap: 9;
 }
 main .searchBar_container .search_bar textarea{
     border: none;
@@ -116,6 +116,8 @@ main .searchBar_container .search_bar textarea{
 .button_container button{
     padding: 10px;
     border-radius: 1rem;
+    border: solid 1px transparent;
+    transition: border 0.2s;
 }
 
 
